@@ -1,0 +1,2 @@
+Our project makes use of many parts of the [Makeblock mBot Mega](https://www.makeblock.com/pages/mbot-mega-smart-remote-control-robot) and the MegaPi microcontroller board.  
+A guide to setting up an Arduino IDE for this platform is available [here](https://support.makeblock.com/hc/en-us/articles/4419572961943-Program-mBot-in-Arduino-IDE)  
