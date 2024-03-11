@@ -1,0 +1,1 @@
+Welcome to the wiki for the Engineering Leadership Council's robotics team project for spring of 2024. Here you will find information about the project and some quick-start resources for contributing to its development.
