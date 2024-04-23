@@ -5,8 +5,12 @@ Our project makes use of many parts of the [Makeblock mBot Mega](https://www.mak
 
 We are utilizing two of the 90 degree gearmotors from the mBot Mega kit for left and right movement with free-moving ball casters to support the rear of the vehicle.
 
-To determine position on the board relative to the black navigation lines we are using a [QTR-8A Reflectance Sensor](https://www.pololu.com/product/960) from Pololu.  
-![image](https://github.com/andyrofl/ASEE2024/assets/1776080/4dc7d54c-569d-4acd-9b7c-f0b6d8127f02)
+To determine position on the board relative to the black navigation lines we are using a [QTRX 8mm x 8 Reflectance Sensor](https://www.pololu.com/product/4248) from Pololu.  
+![0J9114 300](https://github.com/andyrofl/ELCRoboticsProject/assets/1776080/4a34bb0d-1a35-4900-a65d-77c97a8bdde7)
+![0J9137 300](https://github.com/andyrofl/ELCRoboticsProject/assets/1776080/0fd2f568-6a4b-4436-8294-42fa62250997)
+
+
+
 
 
 Additionally we are exploring options with DC motors, servo motors, and limit switches from the mBot kit for other functions of the robot.
